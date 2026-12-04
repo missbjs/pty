@@ -13,7 +13,7 @@ export default defineConfig({
     emptyOutDir: true,
     minify: false,
     rollupOptions: {
-      external: ["node-pty", "@xterm/headless", "strip-ansi", "ws", "crypto", "http", "fs", "path", "os", "tty", "stream", "events", "util", "child_process", "node:fs", "node:path", "node:child_process", "node:http", "url"],
+      external: ["node-pty", "@xterm/headless", "strip-ansi", "ws", "crypto", "http", "fs", "path", "os", "tty", "stream", "events", "util", "child_process", "url", "node:fs", "node:crypto", "node:os", "node:path", "node:tty", "node:stream", "node:events", "node:util", "node:child_process", "node:http", "node:url"],
     },
   },
 });
